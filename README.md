@@ -1,17 +1,49 @@
-## Development Status
+# SpongeBob Story Co-op
 
-**Status: Experimental / Work in Progress**
+An experimental online co-op mod for **SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated (2020)**.
 
-SpongeBob Story Co-op is an experimental, unofficial multiplayer modification for SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated.
+The project aims to bring online co-op to the original single-player campaign using the game's existing Unreal Engine 4 and Steam networking systems.
 
-This is a personal project developed in my spare time, alongside other commitments.
+**Work in progress.** Full campaign co-op is not yet supported. This is a spare-time project with no fixed release schedule.
 
-Development progress may be irregular, and the project may be paused or discontinued at any time. There is no guaranteed release date, development schedule, or commitment to completing full campaign support.
+## Status
 
-This repository documents verified technical progress, known limitations, development milestones, and experimental releases when available.
+Two players can currently connect to the same story session on separate PCs through Steam.
 
-**Please treat all planned features as goals, not promises.**
+Working features:
 
-The project currently demonstrates native online multiplayer with two independently controlled players. However, full cooperative campaign synchronization is not yet implemented.
+- Two independently controlled players.
+- Separate player cameras.
+- Movement and basic actions.
+- Client disconnection without shutting down the host.
+- Reconnecting to the same running host.
 
-No public playable build is available at this stage.
+Shared campaign progression, collectibles, and level transitions are not yet implemented.
+
+## How it works
+
+One player hosts the story session, while the other joins through Steam.
+
+The host owns the game world, and each player has their own PlayerController, Pawn, and camera.
+
+Current development focuses on networking stability. The next major step is synchronizing campaign state.
+
+## Known issues
+
+- Sneaky Move animations are not correctly displayed for the other player.
+- Development diagnostics can cause noticeable stuttering.
+- Most campaign levels have not yet been tested with two players.
+
+See [ROADMAP.md](ROADMAP.md) for development progress.
+
+## Credits
+
+Developed using the research workflow and tools from [Co-op Anything](https://github.com/cranebeaker/coop-anything) by cranebeaker and contributors.
+
+Uses [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) for Unreal Engine modding.
+
+## License
+
+Source code licensing will be finalized before the first public distribution.
+
+No original game files are distributed with this project.
