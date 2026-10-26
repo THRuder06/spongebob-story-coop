@@ -34,7 +34,7 @@ Current development focuses on networking stability. The next major step is sync
 - Development diagnostics can cause noticeable stuttering.
 - Most campaign levels have not yet been tested with two players.
 
-See [ROADMAP.md](ROADMAP.md) for development progress.
+See [ROADMAP.md](ROADMAP.md) and [KNOWN_ISSUES.md](KNOWN_ISSUES.md) for development progress.
 
 ## Credits
 
