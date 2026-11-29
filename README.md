@@ -7,6 +7,8 @@ Experimental online story co-op for **SpongeBob SquarePants: Battle for Bikini B
 
 [Русское описание](README.ru.md) · [Source and offline tests](docs/SOURCE.md) · [Validation status](docs/STATUS.md) · [Known issues](KNOWN_ISSUES.md) · [Roadmap](ROADMAP.md)
 
+Russian-speaking developers: **[script execution and supervised shutdown guide](docs/RUNNING.ru.md)**. The guide separates commands available in this source checkout from game-launch commands that require a complete, separately validated test package.
+
 ## What we are building
 
 Two players on **two separate Windows PCs**, each with their own game instance, input, character and camera. One player runs an authoritative listen server; the other joins through the game's native Steam session and Unreal Engine networking systems.

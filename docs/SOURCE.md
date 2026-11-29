@@ -2,6 +2,8 @@
 
 This repository now includes **experimental source snapshots**, not an installable release. The code is incomplete and exact-build-specific. Publishing it does not certify remote admission, resolve performance issues or start Developer Alpha.
 
+For step-by-step PowerShell instructions in Russian, see [RUNNING.ru.md](RUNNING.ru.md). It includes offline tests, CLI help, limitations of native build recipes and conditional supervised launch/cancel instructions for approved complete packages.
+
 ## Layout
 
 | Path | Purpose |
