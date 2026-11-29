@@ -1,6 +1,6 @@
 # Validation status
 
-Documentation review: 2026-11-29. Based on preserved development reports; this documentation update did not run the game or repeat tests.
+Review: 2026-11-29. Historical runtime conclusions below are based on preserved development reports. A subsequent source-only export adds code and offline tests; it does not add new game or multiplayer evidence. See [source scope](SOURCE.md).
 
 ## Evidence boundaries
 
@@ -13,7 +13,7 @@ Documentation review: 2026-11-29. Based on preserved development reports; this d
 | HostContext-v1 | Local functional/smoothness observations; separate two-PC attempts preserved | Successful new remote admission or strict matched A/B performance improvement |
 | HostContextErrorCleanup-v1 | Offline Lua error-path and negative checks, restoration-event gate checks, inherited supervision/budget checks | Actual camera-hook restoration in a run of this candidate; a fix for the remote-controller rejection |
 
-Detailed development evidence includes private identities and system data and is not published in this documentation repository. These are maintainer summaries, not independently reproducible public test artifacts. Missing or failed results remain missing or failed.
+Detailed development evidence includes private identities and system data and is not published. Historical runtime results are maintainer summaries, not independently reproducible public test artifacts. The exported offline tests are available separately and do not reproduce those runtime results. Missing or failed results remain missing or failed.
 
 ## Latest HostContext failure analysis
 

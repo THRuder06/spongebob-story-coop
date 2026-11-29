@@ -245,3 +245,13 @@ CrashContext.runtime-xml
 *.7z
 
 # Ignore rules are not a privacy audit. Review every staged file before publishing.
+
+# Offline fixture output and native compilation products
+/runtimes/analysis/
+/artifacts/
+*.obj
+*.lib
+*.exp
+active.json
+cancel.txt
+installation.json

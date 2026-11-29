@@ -1,0 +1,4 @@
+# Documentation/tools use consistent text checkout; source snapshots retain the
+# exact reviewed bytes recorded in SOURCE_EXPORT.json, including line endings.
+* text=auto eol=lf
+runtimes/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -35,4 +35,4 @@ Target and recommend two players. Prefer host-authoritative cooperative progress
 2. Prepare a minimal Developer / Tester Alpha with reversible installation and developer diagnostics kept separate.
 3. Consider public alpha only after basic campaign synchronization, beta after broader compatibility, and stable release after reliable two-player campaign support.
 
-Source export, license selection and any release require a separate reviewed package. Updating this documentation does not release a build or authorize M2c development.
+An initial source-only export with the existing MIT notice is available; clean-clone native builds and binary packaging remain unvalidated. Any release requires a separate reviewed package. Publishing source does not release a playable build or authorize M2c development.

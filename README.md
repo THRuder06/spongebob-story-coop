@@ -3,9 +3,9 @@
 Experimental online story co-op for **SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated (2020)**.
 
 > **EARLY, UNFINISHED PROTOTYPE — NOT A PLAYABLE RELEASE.**
-> Full campaign co-op is not implemented. Connection failures, stuttering, input bugs and incomplete cleanup remain under investigation. This repository currently contains project documentation, not an installable mod or a reproducible source build. No Developer Alpha is ready.
+> Full campaign co-op is not implemented. Connection failures, stuttering, input bugs and incomplete cleanup remain under investigation. This repository contains experimental source snapshots and documentation, not an installable mod or a verified reproducible build. No Developer Alpha is ready.
 
-[Русское описание](README.ru.md) · [Validation status](docs/STATUS.md) · [Known issues](KNOWN_ISSUES.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+[Русское описание](README.ru.md) · [Source and offline tests](docs/SOURCE.md) · [Validation status](docs/STATUS.md) · [Known issues](KNOWN_ISSUES.md) · [Roadmap](ROADMAP.md)
 
 ## What we are building
 
@@ -37,7 +37,9 @@ Do not treat a successful connection in one room as a playable cooperative campa
 
 ## Download and installation
 
-**There is no supported installation procedure in this repository yet.** It contains no game files, UE4SS binaries, mod binaries or runtime source. Cloning it does not install the mod.
+**There is no supported installation procedure in this repository yet.** Lua, C++ and Python source for the host cleanup candidate and Minimal-v9 client is available under [runtimes/](runtimes/). Game files, UE4SS binaries, mod binaries and deployable package manifests are intentionally omitted. Cloning it does not install the mod.
+
+Read [source layout, offline test commands and build limitations](docs/SOURCE.md) before using the code. Native compilation and end-to-end packaging from this export have not been validated.
 
 Private development tests use a separate game copy, backed-up saves, original-file guards and supervised shutdown. Ordinary gameplay should not include heavy development observers or profilers. Any future tester package must document its exact supported game build, dependencies, hashes, installation and removal steps before use.
 
@@ -54,4 +56,4 @@ See [ROADMAP.md](ROADMAP.md) and the [architecture overview](docs/ARCHITECTURE.m
 
 This is an unofficial fan project, not affiliated with or endorsed by the game's developers, publishers or rights holders. SpongeBob and the original game remain the property of their respective owners. No original game assets are distributed here.
 
-An open-source license has **not** been selected. Source licensing and third-party notices must be resolved before a source distribution; do not assume this repository grants a license to the game or its assets.
+The exported packages' existing [MIT license](LICENSE) and attribution are retained. See [third-party notices](docs/THIRD_PARTY.md). This does not license the game, its assets or external dependencies; any future binary distribution needs a separate review.

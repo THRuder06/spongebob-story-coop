@@ -1,0 +1,1009 @@
+{
+  "schema": "source-export-v1",
+  "runtime_validated": false,
+  "profiles": {
+    "host-context-error-cleanup-v1": {
+      "origin_candidate": "runtime-host-context-error-cleanup-v1",
+      "origin_manifest_sha256": "912fc0b3dfd28bd61fb70f45b038cec32fd67f74fd5b5989a9e7bb795b093d22",
+      "files": {
+        "acceptance.py": {
+          "sha256": "8b53615934bb6cde7b5fcedd3fa4c388c6ae8644138d456b3313d0bca84f3e74",
+          "original_sha256": "8b53615934bb6cde7b5fcedd3fa4c388c6ae8644138d456b3313d0bca84f3e74",
+          "changes": []
+        },
+        "admission_health.py": {
+          "sha256": "5d9282338418ad701bfca02c91a4d03a42de543fb3edee77e80b985889702f98",
+          "original_sha256": "5d9282338418ad701bfca02c91a4d03a42de543fb3edee77e80b985889702f98",
+          "changes": []
+        },
+        "camera_restoration_score.py": {
+          "sha256": "7410b2539239bd65de91682428d645dccf768caeff520a14ec9b83be876acc3c",
+          "original_sha256": "7410b2539239bd65de91682428d645dccf768caeff520a14ec9b83be876acc3c",
+          "changes": []
+        },
+        "cancel.ps1": {
+          "sha256": "6da0af6025430f4630bb60d7eacf660d6ad2f1b09cc91cec5604d33f1f1e1c73",
+          "original_sha256": "6da0af6025430f4630bb60d7eacf660d6ad2f1b09cc91cec5604d33f1f1e1c73",
+          "changes": []
+        },
+        "cancel.py": {
+          "sha256": "3578a773049c386a7946cbc1b98ff37984903115b1b7d077a90625355928eb22",
+          "original_sha256": "3578a773049c386a7946cbc1b98ff37984903115b1b7d077a90625355928eb22",
+          "changes": []
+        },
+        "collect.ps1": {
+          "sha256": "bafe448da642a815b6d6d2b9fb111bd95268cef6fc7f48619bf2793ba3a7b0a6",
+          "original_sha256": "bafe448da642a815b6d6d2b9fb111bd95268cef6fc7f48619bf2793ba3a7b0a6",
+          "changes": []
+        },
+        "collect.py": {
+          "sha256": "85f76815c2f4913dbaab425f98d5ccff29a403fcbf46d0ce9d3cad63b9f9b485",
+          "original_sha256": "85f76815c2f4913dbaab425f98d5ccff29a403fcbf46d0ce9d3cad63b9f9b485",
+          "changes": []
+        },
+        "compare_results.py": {
+          "sha256": "9fe8c1b4e2799e762e2055e3b66f170ea1ab3751a3620e62a9fb65560f35802c",
+          "original_sha256": "9fe8c1b4e2799e762e2055e3b66f170ea1ab3751a3620e62a9fb65560f35802c",
+          "changes": []
+        },
+        "development/endpoint_measurements.lua": {
+          "sha256": "5739dfec53c5afd9fd41d231266a54689f050ae267f3d5ef7b8c54536c63a811",
+          "original_sha256": "5739dfec53c5afd9fd41d231266a54689f050ae267f3d5ef7b8c54536c63a811",
+          "changes": []
+        },
+        "endpoints.py": {
+          "sha256": "5bdf95c0b49b5c845de90c8402cc5b88e61d8d817653308142cb3e7f901e9dd8",
+          "original_sha256": "5bdf95c0b49b5c845de90c8402cc5b88e61d8d817653308142cb3e7f901e9dd8",
+          "changes": []
+        },
+        "guard_snapshot.py": {
+          "sha256": "3d3469833b28f9afb9ad42ca558724b82aa439d1fb9092a5773ae63047363d1e",
+          "original_sha256": "3d3469833b28f9afb9ad42ca558724b82aa439d1fb9092a5773ae63047363d1e",
+          "changes": []
+        },
+        "guard_support.py": {
+          "sha256": "8fdd1345530392e800a075f2b669a79580795e5114605af038292204ece4a0f6",
+          "original_sha256": "8fdd1345530392e800a075f2b669a79580795e5114605af038292204ece4a0f6",
+          "changes": []
+        },
+        "host_capture.py": {
+          "sha256": "201f7f03f5eacada90c153e43e23a3d6913c70561b5e573c12bb0c78ef37edfd",
+          "original_sha256": "201f7f03f5eacada90c153e43e23a3d6913c70561b5e573c12bb0c78ef37edfd",
+          "changes": []
+        },
+        "host_score.py": {
+          "sha256": "40f222d4b7c5b32ae6b335ecd390f09612899179c1d1c98750eaaa77e8af9598",
+          "original_sha256": "40f222d4b7c5b32ae6b335ecd390f09612899179c1d1c98750eaaa77e8af9598",
+          "changes": []
+        },
+        "install.ps1": {
+          "sha256": "c2c3834018b1f4ba400a8e897cfba13fb9c4cfba6e9e40c87f1bbc0f79dbd5b3",
+          "original_sha256": "c2c3834018b1f4ba400a8e897cfba13fb9c4cfba6e9e40c87f1bbc0f79dbd5b3",
+          "changes": []
+        },
+        "issue_ticket.py": {
+          "sha256": "597a9dc7d1297fa68553a5a053c65d2f15b69f12ece6e3983f84ae8a44759a00",
+          "original_sha256": "597a9dc7d1297fa68553a5a053c65d2f15b69f12ece6e3983f84ae8a44759a00",
+          "changes": []
+        },
+        "live_ticket.py": {
+          "sha256": "ccea2b733440f4a690083d7e9380d18ddd411cdff06828d009d7d1327043366f",
+          "original_sha256": "ccea2b733440f4a690083d7e9380d18ddd411cdff06828d009d7d1327043366f",
+          "changes": []
+        },
+        "native/admission.h": {
+          "sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "original_sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "changes": []
+        },
+        "native/admission_binding.h": {
+          "sha256": "66872911b6ae836e5819b5e5ac7689875859348995a0ebdfb383c4a45fa6cfa4",
+          "original_sha256": "66872911b6ae836e5819b5e5ac7689875859348995a0ebdfb383c4a45fa6cfa4",
+          "changes": []
+        },
+        "native/admission_tests.cpp": {
+          "sha256": "737b2142bd66a9c3bc2e7dffca21789224eafc12a1e0b9a7400eae26670310f6",
+          "original_sha256": "737b2142bd66a9c3bc2e7dffca21789224eafc12a1e0b9a7400eae26670310f6",
+          "changes": []
+        },
+        "native/build-observer.ps1": {
+          "sha256": "8952c9703712b24a3f31ca6151ba2b7640501384162cd157a5b62cb6a3a29d22",
+          "original_sha256": "d594fe16f47a2007ecfac404dc41e5b62506dc0baa69b875fae8bf1e400fc86e",
+          "changes": [
+            "Build-script SDK root made an explicit parameter; no compiler or dependency change."
+          ]
+        },
+        "native/build-tests.ps1": {
+          "sha256": "b154315d8de65ccbaa8d54c39a5020b3f28d56bc12f839affe7b9ffc1d78c777",
+          "original_sha256": "a66d38106e8c07f7ff0dde0126bba92154db75ee5a103448dcf852b7c0d83c9f",
+          "changes": [
+            "Build-script SDK root made an explicit parameter; no compiler or dependency change."
+          ]
+        },
+        "native/deferred_startup.h": {
+          "sha256": "96a6f2a7514d122c8a7141952d06adf86bca8ba19d5e1f684e82e5bb3d1dc2f1",
+          "original_sha256": "96a6f2a7514d122c8a7141952d06adf86bca8ba19d5e1f684e82e5bb3d1dc2f1",
+          "changes": []
+        },
+        "native/request_fields.h": {
+          "sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "original_sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "changes": []
+        },
+        "native/result_observer.cpp": {
+          "sha256": "e1fd2a6c62766879373f4d954e602b5c5bedc46e7124d830cfe9e252b51d5232",
+          "original_sha256": "e1fd2a6c62766879373f4d954e602b5c5bedc46e7124d830cfe9e252b51d5232",
+          "changes": []
+        },
+        "native/startup_watch.h": {
+          "sha256": "4036f135fb9d2218cde0e52bc123c2f7a1cacbd78743760cd3a3b080f2e8aef7",
+          "original_sha256": "4036f135fb9d2218cde0e52bc123c2f7a1cacbd78743760cd3a3b080f2e8aef7",
+          "changes": []
+        },
+        "native/teardown_policy.h": {
+          "sha256": "6affc68cc04258989a1d7b8b61fc9bf7cd9d2715566b24ce084009ed119bc374",
+          "original_sha256": "6affc68cc04258989a1d7b8b61fc9bf7cd9d2715566b24ce084009ed119bc374",
+          "changes": []
+        },
+        "native/world_binding.h": {
+          "sha256": "b6273a102c2bfd5b8ff6e53ffa2b12d363b316fe803faed7199bf2fc9c53812b",
+          "original_sha256": "b6273a102c2bfd5b8ff6e53ffa2b12d363b316fe803faed7199bf2fc9c53812b",
+          "changes": []
+        },
+        "native/world_fields.h": {
+          "sha256": "fd12650a9ff09d221c9a8dd03e6fdbb112074577620494cea69b30b1825e075f",
+          "original_sha256": "fd12650a9ff09d221c9a8dd03e6fdbb112074577620494cea69b30b1825e075f",
+          "changes": []
+        },
+        "package.py": {
+          "sha256": "1002e42a229006a265435d4e1797bf0164d7cfc80d4592f230120a02b532a1a5",
+          "original_sha256": "1002e42a229006a265435d4e1797bf0164d7cfc80d4592f230120a02b532a1a5",
+          "changes": []
+        },
+        "payload/JoinStory/Scripts/join_policy.lua": {
+          "sha256": "6b28e91ed75cb4055e96ad99103e6b8ba2d343d3d3bc7a949bd1404a5b9ba4e4",
+          "original_sha256": "6b28e91ed75cb4055e96ad99103e6b8ba2d343d3d3bc7a949bd1404a5b9ba4e4",
+          "changes": []
+        },
+        "payload/JoinStory/Scripts/native_adapter.lua": {
+          "sha256": "73fc38f38bd57447411969804bbf9d8300384a73b5db91802184aa9a61100ce9",
+          "original_sha256": "73fc38f38bd57447411969804bbf9d8300384a73b5db91802184aa9a61100ce9",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/client.lua": {
+          "sha256": "0e7706fe17e90167114fd86dc4e89fd4f2314d57f00ffb66fbcd7063c317dbb7",
+          "original_sha256": "0e7706fe17e90167114fd86dc4e89fd4f2314d57f00ffb66fbcd7063c317dbb7",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/save_guard.lua": {
+          "sha256": "1bb8ca09f7587164de3bb6126f17e03d0da4de232118c1a2b8fa83bace504284",
+          "original_sha256": "1bb8ca09f7587164de3bb6126f17e03d0da4de232118c1a2b8fa83bace504284",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/world.lua": {
+          "sha256": "1c3d9b4618c0fdba963d9e31d78fbe622bd018bf2d6a243ead19e55b57d9fce3",
+          "original_sha256": "1c3d9b4618c0fdba963d9e31d78fbe622bd018bf2d6a243ead19e55b57d9fce3",
+          "changes": []
+        },
+        "payload/M2aHost/Scripts/main.lua": {
+          "sha256": "a5ea5832b0d8c9e5cc66947fb14e56e306acd66c91ff36ef7447200e7d15c706",
+          "original_sha256": "a5ea5832b0d8c9e5cc66947fb14e56e306acd66c91ff36ef7447200e7d15c706",
+          "changes": []
+        },
+        "payload/M2bNativeBridge/Scripts/main.lua": {
+          "sha256": "ff61bef0ae7bbc832f871fddc33c511670ee3a8c6dfbdea710249db47f75ba04",
+          "original_sha256": "ff61bef0ae7bbc832f871fddc33c511670ee3a8c6dfbdea710249db47f75ba04",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/camera_state.lua": {
+          "sha256": "3ab6d48dcf0b0e7dffdc8acdc44eb0a35c5f588232277d34a5daa9aab91bb680",
+          "original_sha256": "3ab6d48dcf0b0e7dffdc8acdc44eb0a35c5f588232277d34a5daa9aab91bb680",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/error_cleanup.lua": {
+          "sha256": "71aba1876dbd939f0aec262ea90115a64dc12bc726e1e57f9d16cb884c7352cb",
+          "original_sha256": "71aba1876dbd939f0aec262ea90115a64dc12bc726e1e57f9d16cb884c7352cb",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/main.lua": {
+          "sha256": "205c6194bb2a5db83cc010b32aa56067d7f305643b91e63bbacd86bec6d77dee",
+          "original_sha256": "205c6194bb2a5db83cc010b32aa56067d7f305643b91e63bbacd86bec6d77dee",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/observation_pass.lua": {
+          "sha256": "81851971348807de27fe2da7810df8c9d0342b885d461c14507d1764d0fffcd8",
+          "original_sha256": "81851971348807de27fe2da7810df8c9d0342b885d461c14507d1764d0fffcd8",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/pass_tests.lua": {
+          "sha256": "0d11d59321709075e9428463f25b0be8038f8cd2fec67bb17060263097699f6a",
+          "original_sha256": "0d11d59321709075e9428463f25b0be8038f8cd2fec67bb17060263097699f6a",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/state_probe.lua": {
+          "sha256": "1ef8da4defadc0270624f3b40a6153a407dc286f2fc392d978688ab2cedc99c0",
+          "original_sha256": "1ef8da4defadc0270624f3b40a6153a407dc286f2fc392d978688ab2cedc99c0",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/ui_probe.lua": {
+          "sha256": "74172d673246bcc867b1613a4fc1070c13ad52b08d66ccef23865c704b90e113",
+          "original_sha256": "74172d673246bcc867b1613a4fc1070c13ad52b08d66ccef23865c704b90e113",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/ui_state.lua": {
+          "sha256": "f1e23989aede1ee290369cd9ce7d9101ad872d48341949b1ecebe20357fb4e35",
+          "original_sha256": "f1e23989aede1ee290369cd9ce7d9101ad872d48341949b1ecebe20357fb4e35",
+          "changes": []
+        },
+        "payload/M2bSessionAnchor/Scripts/main.lua": {
+          "sha256": "d546f6b1c3a34a95eed4c0717a5f4405b9003249549766ec110475a44491118e",
+          "original_sha256": "d546f6b1c3a34a95eed4c0717a5f4405b9003249549766ec110475a44491118e",
+          "changes": []
+        },
+        "payload/StoryEndpoint/Scripts/endpoint.lua": {
+          "sha256": "0bfef6edb30a00e0e99d0531859c03805ee4c8afe5dc1f013eef80bea9f69bfa",
+          "original_sha256": "0bfef6edb30a00e0e99d0531859c03805ee4c8afe5dc1f013eef80bea9f69bfa",
+          "changes": []
+        },
+        "payload/StoryEndpoint/Scripts/session_context.lua": {
+          "sha256": "5c877aad563adad32a899cafd8f35ed8d7a656f67a3cbf94f7f26a4ff1e781fb",
+          "original_sha256": "5c877aad563adad32a899cafd8f35ed8d7a656f67a3cbf94f7f26a4ff1e781fb",
+          "changes": []
+        },
+        "payload/UE4SS-settings.ini": {
+          "sha256": "60db4f915d25f5bacaaca3335f59a3eb7713165ac3ce2a1b20ae8d704a9ec107",
+          "original_sha256": "8c58c26b193bfb4957447664a599b1ea4ea6fa3fe1245729d1044222de863862",
+          "changes": [
+            "Removed inherited trailing whitespace only; no runtime logic change."
+          ]
+        },
+        "phase.py": {
+          "sha256": "48ad51f8ba0658ce1446bb6f77ce329ba21888f2dce1cc7a31952e049e45509d",
+          "original_sha256": "48ad51f8ba0658ce1446bb6f77ce329ba21888f2dce1cc7a31952e049e45509d",
+          "changes": []
+        },
+        "phase_capture.py": {
+          "sha256": "eb9e808527cf0f44985be0517da210de1e6c4e63ae1f5b0e66fadbb8634715f2",
+          "original_sha256": "eb9e808527cf0f44985be0517da210de1e6c4e63ae1f5b0e66fadbb8634715f2",
+          "changes": []
+        },
+        "player_guard.py": {
+          "sha256": "402ae3a9d7d063f1468cd0ee4a0610f9c2762fff1d4e34ced32bfbae2abf2a16",
+          "original_sha256": "402ae3a9d7d063f1468cd0ee4a0610f9c2762fff1d4e34ced32bfbae2abf2a16",
+          "changes": []
+        },
+        "process_reader.py": {
+          "sha256": "b33e9261f02b9cd57501f33382850bba5482e54d1be6eb8e6c713d0103c8c083",
+          "original_sha256": "b33e9261f02b9cd57501f33382850bba5482e54d1be6eb8e6c713d0103c8c083",
+          "changes": []
+        },
+        "process_watch.py": {
+          "sha256": "092258495c7f5c0eb24135b2f7182dd21600b0efb11980d2c559061c5b82644a",
+          "original_sha256": "092258495c7f5c0eb24135b2f7182dd21600b0efb11980d2c559061c5b82644a",
+          "changes": []
+        },
+        "recover.ps1": {
+          "sha256": "43d320ac225ac30182db297b99caa1a82125d1da6d7cb7dc94aa00fb43f134ba",
+          "original_sha256": "43d320ac225ac30182db297b99caa1a82125d1da6d7cb7dc94aa00fb43f134ba",
+          "changes": []
+        },
+        "recover.py": {
+          "sha256": "59b3b821f222720a64ef20bfb83d2ea6e4e9cae2fc5b300a69b1e723984a0e73",
+          "original_sha256": "59b3b821f222720a64ef20bfb83d2ea6e4e9cae2fc5b300a69b1e723984a0e73",
+          "changes": []
+        },
+        "recovery_checks.py": {
+          "sha256": "704be25e007c8d85d099a704078385c06b0b85d78d5dcbb2adbe0a8378c9cf8d",
+          "original_sha256": "704be25e007c8d85d099a704078385c06b0b85d78d5dcbb2adbe0a8378c9cf8d",
+          "changes": []
+        },
+        "run-client.ps1": {
+          "sha256": "5b99c0bba6b7a30e2e9144a0bc7ee652bd45742c80d210bcd8a0e11cf087b18b",
+          "original_sha256": "5b99c0bba6b7a30e2e9144a0bc7ee652bd45742c80d210bcd8a0e11cf087b18b",
+          "changes": []
+        },
+        "run-host.ps1": {
+          "sha256": "d1afb82073eb594b9a25a44d6cc66ff74f8ec37678e9062517d2c347542e7f8b",
+          "original_sha256": "d1afb82073eb594b9a25a44d6cc66ff74f8ec37678e9062517d2c347542e7f8b",
+          "changes": []
+        },
+        "runtime.py": {
+          "sha256": "b09ab16c130dadf60bd6fb7ee83c26b8728db40497b0df2d2de5ce7990f40112",
+          "original_sha256": "b09ab16c130dadf60bd6fb7ee83c26b8728db40497b0df2d2de5ce7990f40112",
+          "changes": []
+        },
+        "score_writer.py": {
+          "sha256": "7f79b8c871069df37bdd59bbec8e89944c8c6383822528e80d5c73f17738479a",
+          "original_sha256": "7f79b8c871069df37bdd59bbec8e89944c8c6383822528e80d5c73f17738479a",
+          "changes": []
+        },
+        "session_budget.py": {
+          "sha256": "75d90ebfd78ba0dd36c5aff7a59d65179f620f04499288e3bc1e1b3e6823f974",
+          "original_sha256": "75d90ebfd78ba0dd36c5aff7a59d65179f620f04499288e3bc1e1b3e6823f974",
+          "changes": []
+        },
+        "session_player_guard.py": {
+          "sha256": "01502b23d0a75e3a4dde63e06a9918251a3d7f6d54b4dbc124d61580b6397b27",
+          "original_sha256": "01502b23d0a75e3a4dde63e06a9918251a3d7f6d54b4dbc124d61580b6397b27",
+          "changes": []
+        },
+        "source/camera/build.ps1": {
+          "sha256": "1d34db07b80c422e0679b7830a5d7d100b15d1486c88ed7fb606bc9dbe157a91",
+          "original_sha256": "f885a42fafd798ed86671a233d6f4bf10c92c94a76d5d90f1bb72ec0b5697bc1",
+          "changes": [
+            "Build-script SDK root made an explicit parameter; no compiler or dependency change."
+          ]
+        },
+        "source/camera/camera.cpp": {
+          "sha256": "011fee2af8a2269a490b7cc9872ed9fe2ac0ce624c00cad5a5deb21739ca17f9",
+          "original_sha256": "011fee2af8a2269a490b7cc9872ed9fe2ac0ce624c00cad5a5deb21739ca17f9",
+          "changes": []
+        },
+        "source/camera/input_probe.h": {
+          "sha256": "94c726f1c440940f96871b74acef26bd8134de2d80401614b5177eb87713f82f",
+          "original_sha256": "94c726f1c440940f96871b74acef26bd8134de2d80401614b5177eb87713f82f",
+          "changes": []
+        },
+        "source/camera/owner_policy.h": {
+          "sha256": "b75d83a55ba837d37d1334765109e905e01802e8379e3416f5e24b0f8007172d",
+          "original_sha256": "b75d83a55ba837d37d1334765109e905e01802e8379e3416f5e24b0f8007172d",
+          "changes": []
+        },
+        "source/camera/owner_resolution.h": {
+          "sha256": "63a589e021e9a5682b80654db33e6a93ef1a7352140f3f2db97a9cecd6b58124",
+          "original_sha256": "63a589e021e9a5682b80654db33e6a93ef1a7352140f3f2db97a9cecd6b58124",
+          "changes": []
+        },
+        "source/camera/perf_spans.cpp": {
+          "sha256": "08ff1dd022c3e68e8aa47ba75cb641233128a4028a8fc3856c82acad4555fed8",
+          "original_sha256": "08ff1dd022c3e68e8aa47ba75cb641233128a4028a8fc3856c82acad4555fed8",
+          "changes": []
+        },
+        "source/camera/policy_tests.cpp": {
+          "sha256": "ccad36017fd06dcdcd56a91824f855e694d1180f143f0d07c022e2591d0baba4",
+          "original_sha256": "ccad36017fd06dcdcd56a91824f855e694d1180f143f0d07c022e2591d0baba4",
+          "changes": []
+        },
+        "source/camera/probe_tests.cpp": {
+          "sha256": "2984ce26573ec822eeddd03c8593d34a9ad22f3dca159ae4bee4b0bceed3bf27",
+          "original_sha256": "2984ce26573ec822eeddd03c8593d34a9ad22f3dca159ae4bee4b0bceed3bf27",
+          "changes": []
+        },
+        "source/camera/resolution_tests.cpp": {
+          "sha256": "caf23db2747b13076cb6e644695837d3dc293275f66a7aab315a894c5c6db66b",
+          "original_sha256": "caf23db2747b13076cb6e644695837d3dc293275f66a7aab315a894c5c6db66b",
+          "changes": []
+        },
+        "source/camera/writer_probe.h": {
+          "sha256": "a51e031bb723339c6d3ac8885759c65860535e8c3869841a700ef99e86953b17",
+          "original_sha256": "a51e031bb723339c6d3ac8885759c65860535e8c3869841a700ef99e86953b17",
+          "changes": []
+        },
+        "source/host-metadata/bridge.cpp": {
+          "sha256": "4e03b2190bf8fb678bb643c84bf8de4f1f6588ad916b35b14a9a734d8232e7d0",
+          "original_sha256": "4e03b2190bf8fb678bb643c84bf8de4f1f6588ad916b35b14a9a734d8232e7d0",
+          "changes": []
+        },
+        "source/host-metadata/live_host.h": {
+          "sha256": "d0185beaeada71fc8d97746838f1f8ae66cdce120e17e794e44118d2e14f4cfe",
+          "original_sha256": "d0185beaeada71fc8d97746838f1f8ae66cdce120e17e794e44118d2e14f4cfe",
+          "changes": []
+        },
+        "source/host-observer/admission.h": {
+          "sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "original_sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "changes": []
+        },
+        "source/host-observer/admission_binding.h": {
+          "sha256": "66872911b6ae836e5819b5e5ac7689875859348995a0ebdfb383c4a45fa6cfa4",
+          "original_sha256": "66872911b6ae836e5819b5e5ac7689875859348995a0ebdfb383c4a45fa6cfa4",
+          "changes": []
+        },
+        "source/host-observer/admission_tests.cpp": {
+          "sha256": "117660bb60873fdeb9974dc573cc6fb0221db545773c112d2fd217026e8fbd1b",
+          "original_sha256": "117660bb60873fdeb9974dc573cc6fb0221db545773c112d2fd217026e8fbd1b",
+          "changes": []
+        },
+        "source/host-observer/deferred_startup.h": {
+          "sha256": "96a6f2a7514d122c8a7141952d06adf86bca8ba19d5e1f684e82e5bb3d1dc2f1",
+          "original_sha256": "96a6f2a7514d122c8a7141952d06adf86bca8ba19d5e1f684e82e5bb3d1dc2f1",
+          "changes": []
+        },
+        "source/host-observer/request_fields.h": {
+          "sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "original_sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "changes": []
+        },
+        "source/host-observer/result_observer.cpp": {
+          "sha256": "bd811737c57d13d52c41303ab98f67a741779527a76316f090db512639a33db2",
+          "original_sha256": "bd811737c57d13d52c41303ab98f67a741779527a76316f090db512639a33db2",
+          "changes": []
+        },
+        "source/host-observer/startup_watch.h": {
+          "sha256": "c6f56fdd38dfa84d5e4140ad89d40b35f1872983828862c534a8bc19ebf39766",
+          "original_sha256": "c6f56fdd38dfa84d5e4140ad89d40b35f1872983828862c534a8bc19ebf39766",
+          "changes": []
+        },
+        "steam_cache_guard.py": {
+          "sha256": "635a3239733e4bb8eaf94ab2c7b2807f08554b717a69b92d51a0e206286ba230",
+          "original_sha256": "635a3239733e4bb8eaf94ab2c7b2807f08554b717a69b92d51a0e206286ba230",
+          "changes": []
+        },
+        "targeted_startup.py": {
+          "sha256": "8a9cb7c91f79577cae34dd153483b314a5e7eaf6c7564078f7093053e2265ee7",
+          "original_sha256": "8a9cb7c91f79577cae34dd153483b314a5e7eaf6c7564078f7093053e2265ee7",
+          "changes": []
+        },
+        "teardown_score.py": {
+          "sha256": "d5703225cfc6e4759ef46caa61e3a58f50b290278c262953b8d2360468e92b13",
+          "original_sha256": "d5703225cfc6e4759ef46caa61e3a58f50b290278c262953b8d2360468e92b13",
+          "changes": []
+        },
+        "test_live_ticket.py": {
+          "sha256": "7ebba77868310d0f3f919da35a5903c3d9a09102d008113863a38cffd0f578a1",
+          "original_sha256": "7ebba77868310d0f3f919da35a5903c3d9a09102d008113863a38cffd0f578a1",
+          "changes": []
+        },
+        "test_phase_capture.py": {
+          "sha256": "2c8bbefcff39c6e40d5acb9ab0433852e2cd5e472ea342f31ee4c0cc682f0c04",
+          "original_sha256": "2c8bbefcff39c6e40d5acb9ab0433852e2cd5e472ea342f31ee4c0cc682f0c04",
+          "changes": []
+        },
+        "tests/test_guard_snapshot.py": {
+          "sha256": "b2f483187f2d5a9750d32ed24c395efb2b1c3359f12926965253b35167e178d4",
+          "original_sha256": "b2f483187f2d5a9750d32ed24c395efb2b1c3359f12926965253b35167e178d4",
+          "changes": []
+        },
+        "tests/test_recovery_restored.py": {
+          "sha256": "0443161c31f4d194d64beee6fabe8fb41a758d88a04ec327e3a737092bb1baa1",
+          "original_sha256": "0443161c31f4d194d64beee6fabe8fb41a758d88a04ec327e3a737092bb1baa1",
+          "changes": []
+        },
+        "tests/test_session_budget.py": {
+          "sha256": "88c352062def2ddca649fc4505cc994bd442a35b9d30b50e130c686e8de2df8c",
+          "original_sha256": "88c352062def2ddca649fc4505cc994bd442a35b9d30b50e130c686e8de2df8c",
+          "changes": []
+        },
+        "tests/test_steam_cache_guard.py": {
+          "sha256": "00127735884ce5aeb1144c6bc1a2d9f23e2826af5a67bef7b8a7b7171d1f359b",
+          "original_sha256": "00127735884ce5aeb1144c6bc1a2d9f23e2826af5a67bef7b8a7b7171d1f359b",
+          "changes": []
+        },
+        "tests/test_supervision.py": {
+          "sha256": "e2ad7c7bf3c4a1702b89f2c6eacf04de2cdefe0e50998cc30f92ece08fb31ad1",
+          "original_sha256": "e2ad7c7bf3c4a1702b89f2c6eacf04de2cdefe0e50998cc30f92ece08fb31ad1",
+          "changes": []
+        },
+        "uninstall.ps1": {
+          "sha256": "90a8a3357ce60de38d28b59ce145c4aaff6020afec46fa04287e3cbde0229de1",
+          "original_sha256": "90a8a3357ce60de38d28b59ce145c4aaff6020afec46fa04287e3cbde0229de1",
+          "changes": []
+        },
+        "vendor/gameslot.py": {
+          "sha256": "7a939829c6a782c774226a5c72f4137c1b94af60730d02c75b6251bfd2ceaf3d",
+          "original_sha256": "7a939829c6a782c774226a5c72f4137c1b94af60730d02c75b6251bfd2ceaf3d",
+          "changes": []
+        },
+        "vendor/host_gate.py": {
+          "sha256": "b1029fa7dd4cabba3678538584e0abe5b311e1b00f5aa00819fd98db2cae4e59",
+          "original_sha256": "b1029fa7dd4cabba3678538584e0abe5b311e1b00f5aa00819fd98db2cae4e59",
+          "changes": []
+        },
+        "verify.ps1": {
+          "sha256": "11830c0d8aefcb8ce6efba7b3e34dc9a393f1d5d097249d565dd7cfed06f4bb2",
+          "original_sha256": "11830c0d8aefcb8ce6efba7b3e34dc9a393f1d5d097249d565dd7cfed06f4bb2",
+          "changes": []
+        }
+      },
+      "excluded": [
+        "CANDIDATE.md",
+        "CORE_PROFILE.md",
+        "LICENSE",
+        "manifest.json",
+        "P0_TEST.md",
+        "parent-manifest.json",
+        "payload/JoinStoryClient/result-observer.dll",
+        "payload/M2bNativeBridge/bridge.dll",
+        "payload/M2bNativeBridge/camera.dll",
+        "payload/M2bNativeBridge/perf.dll",
+        "payload/M2bNativeBridge/result-observer.dll",
+        "preserved-source-pins.json",
+        "README-legacy.md",
+        "README.md",
+        "source/camera/reflection-pins.json",
+        "UI_TEST.md",
+        "VALIDATION.md"
+      ]
+    },
+    "minimal-v9-client": {
+      "origin_candidate": "runtime-core-menu-share-v9-client",
+      "origin_manifest_sha256": "fcdd0c6d10076e7382f69c4849590e58d0b156f11675a38279ade72a8ce4a080",
+      "files": {
+        "acceptance.py": {
+          "sha256": "8b53615934bb6cde7b5fcedd3fa4c388c6ae8644138d456b3313d0bca84f3e74",
+          "original_sha256": "8b53615934bb6cde7b5fcedd3fa4c388c6ae8644138d456b3313d0bca84f3e74",
+          "changes": []
+        },
+        "admission_health.py": {
+          "sha256": "5d9282338418ad701bfca02c91a4d03a42de543fb3edee77e80b985889702f98",
+          "original_sha256": "5d9282338418ad701bfca02c91a4d03a42de543fb3edee77e80b985889702f98",
+          "changes": []
+        },
+        "audit_workspace.py": {
+          "sha256": "ffd4bd551c3df7e1ed827b99181550c75488bf9a0750b036321f4087b73f0718",
+          "original_sha256": "ffd4bd551c3df7e1ed827b99181550c75488bf9a0750b036321f4087b73f0718",
+          "changes": []
+        },
+        "cancel.ps1": {
+          "sha256": "6da0af6025430f4630bb60d7eacf660d6ad2f1b09cc91cec5604d33f1f1e1c73",
+          "original_sha256": "6da0af6025430f4630bb60d7eacf660d6ad2f1b09cc91cec5604d33f1f1e1c73",
+          "changes": []
+        },
+        "cancel.py": {
+          "sha256": "3578a773049c386a7946cbc1b98ff37984903115b1b7d077a90625355928eb22",
+          "original_sha256": "3578a773049c386a7946cbc1b98ff37984903115b1b7d077a90625355928eb22",
+          "changes": []
+        },
+        "collect.ps1": {
+          "sha256": "bafe448da642a815b6d6d2b9fb111bd95268cef6fc7f48619bf2793ba3a7b0a6",
+          "original_sha256": "bafe448da642a815b6d6d2b9fb111bd95268cef6fc7f48619bf2793ba3a7b0a6",
+          "changes": []
+        },
+        "collect.py": {
+          "sha256": "5c4eeeedf83d650f329e72e25e356b256c8571fce8652f329a5d8fe09da3a166",
+          "original_sha256": "5c4eeeedf83d650f329e72e25e356b256c8571fce8652f329a5d8fe09da3a166",
+          "changes": []
+        },
+        "compare_results.py": {
+          "sha256": "9fe8c1b4e2799e762e2055e3b66f170ea1ab3751a3620e62a9fb65560f35802c",
+          "original_sha256": "9fe8c1b4e2799e762e2055e3b66f170ea1ab3751a3620e62a9fb65560f35802c",
+          "changes": []
+        },
+        "endpoints.py": {
+          "sha256": "a54b2a503a795edfa0c5c50a06dc2816f2b0b0061651baa7c9f1bcbb581ba4df",
+          "original_sha256": "a54b2a503a795edfa0c5c50a06dc2816f2b0b0061651baa7c9f1bcbb581ba4df",
+          "changes": []
+        },
+        "guard_snapshot.py": {
+          "sha256": "3d3469833b28f9afb9ad42ca558724b82aa439d1fb9092a5773ae63047363d1e",
+          "original_sha256": "3d3469833b28f9afb9ad42ca558724b82aa439d1fb9092a5773ae63047363d1e",
+          "changes": []
+        },
+        "guard_support.py": {
+          "sha256": "8fdd1345530392e800a075f2b669a79580795e5114605af038292204ece4a0f6",
+          "original_sha256": "8fdd1345530392e800a075f2b669a79580795e5114605af038292204ece4a0f6",
+          "changes": []
+        },
+        "host_capture.py": {
+          "sha256": "201f7f03f5eacada90c153e43e23a3d6913c70561b5e573c12bb0c78ef37edfd",
+          "original_sha256": "201f7f03f5eacada90c153e43e23a3d6913c70561b5e573c12bb0c78ef37edfd",
+          "changes": []
+        },
+        "host_score.py": {
+          "sha256": "40f222d4b7c5b32ae6b335ecd390f09612899179c1d1c98750eaaa77e8af9598",
+          "original_sha256": "40f222d4b7c5b32ae6b335ecd390f09612899179c1d1c98750eaaa77e8af9598",
+          "changes": []
+        },
+        "install.ps1": {
+          "sha256": "c2c3834018b1f4ba400a8e897cfba13fb9c4cfba6e9e40c87f1bbc0f79dbd5b3",
+          "original_sha256": "c2c3834018b1f4ba400a8e897cfba13fb9c4cfba6e9e40c87f1bbc0f79dbd5b3",
+          "changes": []
+        },
+        "native/admission.h": {
+          "sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "original_sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "changes": []
+        },
+        "native/admission_binding.h": {
+          "sha256": "ce7f4a429c0f4094a9ac02933e4ed32abea51590c5e05f0cbbad8eb5ff92a6e2",
+          "original_sha256": "ce7f4a429c0f4094a9ac02933e4ed32abea51590c5e05f0cbbad8eb5ff92a6e2",
+          "changes": []
+        },
+        "native/admission_tests.cpp": {
+          "sha256": "d1c52418a7c0b9c6b9e9f906c4f9ca789921303ff98f83161c00d6866a2b37f9",
+          "original_sha256": "d1c52418a7c0b9c6b9e9f906c4f9ca789921303ff98f83161c00d6866a2b37f9",
+          "changes": []
+        },
+        "native/build-observer.ps1": {
+          "sha256": "8952c9703712b24a3f31ca6151ba2b7640501384162cd157a5b62cb6a3a29d22",
+          "original_sha256": "d594fe16f47a2007ecfac404dc41e5b62506dc0baa69b875fae8bf1e400fc86e",
+          "changes": [
+            "Build-script SDK root made an explicit parameter; no compiler or dependency change."
+          ]
+        },
+        "native/build-tests.ps1": {
+          "sha256": "df8774d03c29104fdf6c24d20da2b18cd0ac558d1582096f42737bc5559e50fb",
+          "original_sha256": "ef29b3d3e50d1b29c22f5a53e32c4ff4877623e78d83ef245fe8f7eee7bf6fb8",
+          "changes": [
+            "Build-script SDK root made an explicit parameter; no compiler or dependency change."
+          ]
+        },
+        "native/deferred_startup.h": {
+          "sha256": "2a9dc63ce6485e03ea381223c09505c66082f4e7cdc1ecbaa1f83ffd6066baab",
+          "original_sha256": "2a9dc63ce6485e03ea381223c09505c66082f4e7cdc1ecbaa1f83ffd6066baab",
+          "changes": []
+        },
+        "native/dispatch_health.h": {
+          "sha256": "27f4c3d947e8553d2b237eb1c18cd4affc3de6de1bdc9c31e40b85121e22295c",
+          "original_sha256": "27f4c3d947e8553d2b237eb1c18cd4affc3de6de1bdc9c31e40b85121e22295c",
+          "changes": []
+        },
+        "native/dispatch_tests.cpp": {
+          "sha256": "389aaccd29992c7dcd4b4fe1460464592cf0c9a91f02dcaa9ddbc70d06c7f5b8",
+          "original_sha256": "389aaccd29992c7dcd4b4fe1460464592cf0c9a91f02dcaa9ddbc70d06c7f5b8",
+          "changes": []
+        },
+        "native/game_route_observer.h": {
+          "sha256": "98a69720e3d5849f9a579cc4d6d0473747985154a8542972ec3ce439ebb31011",
+          "original_sha256": "98a69720e3d5849f9a579cc4d6d0473747985154a8542972ec3ce439ebb31011",
+          "changes": []
+        },
+        "native/input_probe.h": {
+          "sha256": "695e1bd34c47bca1f73106f2f98cfc9934fd121386815036a778d79ce40ef19b",
+          "original_sha256": "695e1bd34c47bca1f73106f2f98cfc9934fd121386815036a778d79ce40ef19b",
+          "changes": []
+        },
+        "native/invite_lookup_observer.h": {
+          "sha256": "120c533bfc47b3a6e6d57ea850572b2059c6790b102c0308df9d61fea3cb3d48",
+          "original_sha256": "120c533bfc47b3a6e6d57ea850572b2059c6790b102c0308df9d61fea3cb3d48",
+          "changes": []
+        },
+        "native/menu_route.h": {
+          "sha256": "fefb1b94f94299047ad6d9252bbd79cf4b744c6d5d0604f5901b2ce17058d1f5",
+          "original_sha256": "fefb1b94f94299047ad6d9252bbd79cf4b744c6d5d0604f5901b2ce17058d1f5",
+          "changes": []
+        },
+        "native/profile_detail.h": {
+          "sha256": "b37f8eac97377ff0149b8c8ff37a76e3db75788f4f0642de8e80e58fd1801de1",
+          "original_sha256": "b37f8eac97377ff0149b8c8ff37a76e3db75788f4f0642de8e80e58fd1801de1",
+          "changes": []
+        },
+        "native/request_fields.h": {
+          "sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "original_sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "changes": []
+        },
+        "native/result_observer.cpp": {
+          "sha256": "cc23f1f4715fa85a7968a73f42716ebcef41a2aafb6ab144be3656bd7c70554d",
+          "original_sha256": "cc23f1f4715fa85a7968a73f42716ebcef41a2aafb6ab144be3656bd7c70554d",
+          "changes": []
+        },
+        "native/startup_watch.h": {
+          "sha256": "351f5bba257ed048b281fcc6c83c737fadd81239279d8a7179db5dca9f8084ee",
+          "original_sha256": "351f5bba257ed048b281fcc6c83c737fadd81239279d8a7179db5dca9f8084ee",
+          "changes": []
+        },
+        "native/teardown_counts.h": {
+          "sha256": "f7ac1ba0886ce5b67ea427c106f5a17910a8dfe7307fb145d8d9a5d869c9dba2",
+          "original_sha256": "f7ac1ba0886ce5b67ea427c106f5a17910a8dfe7307fb145d8d9a5d869c9dba2",
+          "changes": []
+        },
+        "native/teardown_observer.h": {
+          "sha256": "fa9e404971bb30643d739d0294f73d975a3e9cc84e40eb541cbc51c5bfb54099",
+          "original_sha256": "fa9e404971bb30643d739d0294f73d975a3e9cc84e40eb541cbc51c5bfb54099",
+          "changes": []
+        },
+        "native/teardown_policy.h": {
+          "sha256": "6affc68cc04258989a1d7b8b61fc9bf7cd9d2715566b24ce084009ed119bc374",
+          "original_sha256": "6affc68cc04258989a1d7b8b61fc9bf7cd9d2715566b24ce084009ed119bc374",
+          "changes": []
+        },
+        "native/teardown_policy_tests.cpp": {
+          "sha256": "65d0388a50ebc7e43bfed32fd6608d963dfc5098ce3bfb118ef54efc0345e76d",
+          "original_sha256": "65d0388a50ebc7e43bfed32fd6608d963dfc5098ce3bfb118ef54efc0345e76d",
+          "changes": []
+        },
+        "native/tick_measurement.h": {
+          "sha256": "d3fc063b4e449e9fa5f700a6f36e098300f9a99e02ee1a13c4675072be3f045c",
+          "original_sha256": "d3fc063b4e449e9fa5f700a6f36e098300f9a99e02ee1a13c4675072be3f045c",
+          "changes": []
+        },
+        "native/ui_first_failure.h": {
+          "sha256": "3992f11a6b90af14b412e3c6e4cadf8d7cc290f894bd4c7ee9d53a339ef873a8",
+          "original_sha256": "3992f11a6b90af14b412e3c6e4cadf8d7cc290f894bd4c7ee9d53a339ef873a8",
+          "changes": []
+        },
+        "native/world_binding.h": {
+          "sha256": "24de25762fb9b55bdc5bd72bbe719d1fdebf1c7df5cbe7ed77bb514c17a33f0f",
+          "original_sha256": "24de25762fb9b55bdc5bd72bbe719d1fdebf1c7df5cbe7ed77bb514c17a33f0f",
+          "changes": []
+        },
+        "native/world_fields.h": {
+          "sha256": "fd12650a9ff09d221c9a8dd03e6fdbb112074577620494cea69b30b1825e075f",
+          "original_sha256": "fd12650a9ff09d221c9a8dd03e6fdbb112074577620494cea69b30b1825e075f",
+          "changes": []
+        },
+        "package.py": {
+          "sha256": "1002e42a229006a265435d4e1797bf0164d7cfc80d4592f230120a02b532a1a5",
+          "original_sha256": "1002e42a229006a265435d4e1797bf0164d7cfc80d4592f230120a02b532a1a5",
+          "changes": []
+        },
+        "payload/JoinStory/Scripts/join_policy.lua": {
+          "sha256": "6b28e91ed75cb4055e96ad99103e6b8ba2d343d3d3bc7a949bd1404a5b9ba4e4",
+          "original_sha256": "6b28e91ed75cb4055e96ad99103e6b8ba2d343d3d3bc7a949bd1404a5b9ba4e4",
+          "changes": []
+        },
+        "payload/JoinStory/Scripts/native_adapter.lua": {
+          "sha256": "73fc38f38bd57447411969804bbf9d8300384a73b5db91802184aa9a61100ce9",
+          "original_sha256": "73fc38f38bd57447411969804bbf9d8300384a73b5db91802184aa9a61100ce9",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/camera_state.lua": {
+          "sha256": "3ab6d48dcf0b0e7dffdc8acdc44eb0a35c5f588232277d34a5daa9aab91bb680",
+          "original_sha256": "3ab6d48dcf0b0e7dffdc8acdc44eb0a35c5f588232277d34a5daa9aab91bb680",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/client.lua": {
+          "sha256": "8aba4ce8e36c45feaf6a8b8ba0d5473cf20682570c2c71c6541407d4f330b66b",
+          "original_sha256": "8aba4ce8e36c45feaf6a8b8ba0d5473cf20682570c2c71c6541407d4f330b66b",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/endpoint_tests.lua": {
+          "sha256": "eb38334271375fc3aeecfe52913445a31d37d266eeffeed3b6020febd2062fdf",
+          "original_sha256": "eb38334271375fc3aeecfe52913445a31d37d266eeffeed3b6020febd2062fdf",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/menu_route.lua": {
+          "sha256": "5197350b1a18368b831846bca5ae8fcb6abbb8017102fa9f84742ca24e7905d2",
+          "original_sha256": "5197350b1a18368b831846bca5ae8fcb6abbb8017102fa9f84742ca24e7905d2",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/menu_runtime.lua": {
+          "sha256": "0acd4ea4e6c70ca94186490f0c6b8b912bf77018b2f7229baf6d10d2c1407461",
+          "original_sha256": "0acd4ea4e6c70ca94186490f0c6b8b912bf77018b2f7229baf6d10d2c1407461",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/observation_pass.lua": {
+          "sha256": "f1ca9e3ec51688c99da4cf65560f9f3bdcb461b03cf9580ee3f2c7c108a5e8cc",
+          "original_sha256": "f1ca9e3ec51688c99da4cf65560f9f3bdcb461b03cf9580ee3f2c7c108a5e8cc",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/pass_tests.lua": {
+          "sha256": "1b89926acccf075800c1631e41a4c8905459ac8058e30f7ab78382506ed5bf73",
+          "original_sha256": "1b89926acccf075800c1631e41a4c8905459ac8058e30f7ab78382506ed5bf73",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/readiness_pulse.lua": {
+          "sha256": "0fd5ac8a85e562859408bbb211e07d6d9d61d2e07c17fda4305eeac13b515694",
+          "original_sha256": "0fd5ac8a85e562859408bbb211e07d6d9d61d2e07c17fda4305eeac13b515694",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/save_guard.lua": {
+          "sha256": "1bb8ca09f7587164de3bb6126f17e03d0da4de232118c1a2b8fa83bace504284",
+          "original_sha256": "1bb8ca09f7587164de3bb6126f17e03d0da4de232118c1a2b8fa83bace504284",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/settings_ready.lua": {
+          "sha256": "6b7801d52e20d97059a15969c39541d1469a82eabc09c80bfc28745653db6c59",
+          "original_sha256": "6b7801d52e20d97059a15969c39541d1469a82eabc09c80bfc28745653db6c59",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/ui_state.lua": {
+          "sha256": "a8ed20ec7772d1e96c7cd558a27a782fcac1838c90c6a8f40b559ba18b5d334a",
+          "original_sha256": "a8ed20ec7772d1e96c7cd558a27a782fcac1838c90c6a8f40b559ba18b5d334a",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/user_ready.lua": {
+          "sha256": "4d6f021a90600389115079e9c1fe39255b234843810f86e8b354ae67dc2743c4",
+          "original_sha256": "4d6f021a90600389115079e9c1fe39255b234843810f86e8b354ae67dc2743c4",
+          "changes": []
+        },
+        "payload/JoinStoryClient/Scripts/world.lua": {
+          "sha256": "1c3d9b4618c0fdba963d9e31d78fbe622bd018bf2d6a243ead19e55b57d9fce3",
+          "original_sha256": "1c3d9b4618c0fdba963d9e31d78fbe622bd018bf2d6a243ead19e55b57d9fce3",
+          "changes": []
+        },
+        "payload/M2aHost/Scripts/main.lua": {
+          "sha256": "8bd6b350c248f94044628b8f5f95c334e7cf73b3832b28be1dcbabea07d72539",
+          "original_sha256": "8bd6b350c248f94044628b8f5f95c334e7cf73b3832b28be1dcbabea07d72539",
+          "changes": []
+        },
+        "payload/M2bNativeBridge/Scripts/main.lua": {
+          "sha256": "ff61bef0ae7bbc832f871fddc33c511670ee3a8c6dfbdea710249db47f75ba04",
+          "original_sha256": "ff61bef0ae7bbc832f871fddc33c511670ee3a8c6dfbdea710249db47f75ba04",
+          "changes": []
+        },
+        "payload/M2bSerialHost/Scripts/main.lua": {
+          "sha256": "73e9ee2b54db830c8d4b7a4370da3525eba9910312ab94bd3b4721b436d9824e",
+          "original_sha256": "73e9ee2b54db830c8d4b7a4370da3525eba9910312ab94bd3b4721b436d9824e",
+          "changes": []
+        },
+        "payload/M2bSessionAnchor/Scripts/main.lua": {
+          "sha256": "d546f6b1c3a34a95eed4c0717a5f4405b9003249549766ec110475a44491118e",
+          "original_sha256": "d546f6b1c3a34a95eed4c0717a5f4405b9003249549766ec110475a44491118e",
+          "changes": []
+        },
+        "payload/StoryEndpoint/Scripts/development_measurements.lua": {
+          "sha256": "5739dfec53c5afd9fd41d231266a54689f050ae267f3d5ef7b8c54536c63a811",
+          "original_sha256": "5739dfec53c5afd9fd41d231266a54689f050ae267f3d5ef7b8c54536c63a811",
+          "changes": []
+        },
+        "payload/StoryEndpoint/Scripts/endpoint.lua": {
+          "sha256": "075b08c956076ed07b6a2944c5b0708f7e00d12214c2625d8e38ba5659c9d061",
+          "original_sha256": "075b08c956076ed07b6a2944c5b0708f7e00d12214c2625d8e38ba5659c9d061",
+          "changes": []
+        },
+        "payload/StoryEndpoint/Scripts/reference_v4.lua": {
+          "sha256": "bb2cf137175e35e881af79367ca35e97e2d0dcdce88ba2ddde04a96c5a9551ca",
+          "original_sha256": "bb2cf137175e35e881af79367ca35e97e2d0dcdce88ba2ddde04a96c5a9551ca",
+          "changes": []
+        },
+        "payload/UE4SS-settings.ini": {
+          "sha256": "60db4f915d25f5bacaaca3335f59a3eb7713165ac3ce2a1b20ae8d704a9ec107",
+          "original_sha256": "8c58c26b193bfb4957447664a599b1ea4ea6fa3fe1245729d1044222de863862",
+          "changes": [
+            "Removed inherited trailing whitespace only; no runtime logic change."
+          ]
+        },
+        "phase_capture.py": {
+          "sha256": "eb9e808527cf0f44985be0517da210de1e6c4e63ae1f5b0e66fadbb8634715f2",
+          "original_sha256": "eb9e808527cf0f44985be0517da210de1e6c4e63ae1f5b0e66fadbb8634715f2",
+          "changes": []
+        },
+        "process_reader.py": {
+          "sha256": "b33e9261f02b9cd57501f33382850bba5482e54d1be6eb8e6c713d0103c8c083",
+          "original_sha256": "b33e9261f02b9cd57501f33382850bba5482e54d1be6eb8e6c713d0103c8c083",
+          "changes": []
+        },
+        "process_watch.py": {
+          "sha256": "092258495c7f5c0eb24135b2f7182dd21600b0efb11980d2c559061c5b82644a",
+          "original_sha256": "092258495c7f5c0eb24135b2f7182dd21600b0efb11980d2c559061c5b82644a",
+          "changes": []
+        },
+        "profile-labels.json": {
+          "sha256": "905fecbf243c903cdb1c618df7da5735af91e4f8789991b27545905ecc83b0b1",
+          "original_sha256": "905fecbf243c903cdb1c618df7da5735af91e4f8789991b27545905ecc83b0b1",
+          "changes": []
+        },
+        "profile_detail.py": {
+          "sha256": "8fd645c65ce5938e95da02b2459b9e7f55c36346f90e4afbc729fa3f093d8796",
+          "original_sha256": "8fd645c65ce5938e95da02b2459b9e7f55c36346f90e4afbc729fa3f093d8796",
+          "changes": []
+        },
+        "recover.ps1": {
+          "sha256": "43d320ac225ac30182db297b99caa1a82125d1da6d7cb7dc94aa00fb43f134ba",
+          "original_sha256": "43d320ac225ac30182db297b99caa1a82125d1da6d7cb7dc94aa00fb43f134ba",
+          "changes": []
+        },
+        "recover.py": {
+          "sha256": "9b907faec7e51a797c9e6ef31f588aa818dee53ef9cf076feb489c0a17974f39",
+          "original_sha256": "9b907faec7e51a797c9e6ef31f588aa818dee53ef9cf076feb489c0a17974f39",
+          "changes": []
+        },
+        "run-client.ps1": {
+          "sha256": "5b99c0bba6b7a30e2e9144a0bc7ee652bd45742c80d210bcd8a0e11cf087b18b",
+          "original_sha256": "5b99c0bba6b7a30e2e9144a0bc7ee652bd45742c80d210bcd8a0e11cf087b18b",
+          "changes": []
+        },
+        "run-host.ps1": {
+          "sha256": "d1afb82073eb594b9a25a44d6cc66ff74f8ec37678e9062517d2c347542e7f8b",
+          "original_sha256": "d1afb82073eb594b9a25a44d6cc66ff74f8ec37678e9062517d2c347542e7f8b",
+          "changes": []
+        },
+        "runtime.py": {
+          "sha256": "13f8ceb9acd73269b792832a74ecb88120f1cdde3440059f0e140e98b7b7dca4",
+          "original_sha256": "4e3ecd2653ea20fee0ebe1a4dbc8bb5585924b2a365b91eec457d38e6c3b60da",
+          "changes": [
+            "Removed inherited trailing whitespace only; no runtime logic change."
+          ]
+        },
+        "session_budget.py": {
+          "sha256": "86a014cc8da51ddf8948f78226f4233ebcadf7869cd9b2ba71bec2d895bf6e26",
+          "original_sha256": "86a014cc8da51ddf8948f78226f4233ebcadf7869cd9b2ba71bec2d895bf6e26",
+          "changes": []
+        },
+        "source/host-metadata/bridge.cpp": {
+          "sha256": "7c04d11b1434a69382926e5381cb3658ac2b26059c69bb0ddd3645371fa27fda",
+          "original_sha256": "7c04d11b1434a69382926e5381cb3658ac2b26059c69bb0ddd3645371fa27fda",
+          "changes": []
+        },
+        "source/host-observer/admission.h": {
+          "sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "original_sha256": "0b3aad3251b05409e939641b066072d6af58b0fd5c5b2d639d330b93fc8aa6d1",
+          "changes": []
+        },
+        "source/host-observer/admission_binding.h": {
+          "sha256": "66872911b6ae836e5819b5e5ac7689875859348995a0ebdfb383c4a45fa6cfa4",
+          "original_sha256": "66872911b6ae836e5819b5e5ac7689875859348995a0ebdfb383c4a45fa6cfa4",
+          "changes": []
+        },
+        "source/host-observer/admission_tests.cpp": {
+          "sha256": "117660bb60873fdeb9974dc573cc6fb0221db545773c112d2fd217026e8fbd1b",
+          "original_sha256": "117660bb60873fdeb9974dc573cc6fb0221db545773c112d2fd217026e8fbd1b",
+          "changes": []
+        },
+        "source/host-observer/deferred_startup.h": {
+          "sha256": "96a6f2a7514d122c8a7141952d06adf86bca8ba19d5e1f684e82e5bb3d1dc2f1",
+          "original_sha256": "96a6f2a7514d122c8a7141952d06adf86bca8ba19d5e1f684e82e5bb3d1dc2f1",
+          "changes": []
+        },
+        "source/host-observer/request_fields.h": {
+          "sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "original_sha256": "530849831e9d7ce1e436aeab2259eb4fecd5d60c312881d6d82e968b86fcc729",
+          "changes": []
+        },
+        "source/host-observer/result_observer.cpp": {
+          "sha256": "bd811737c57d13d52c41303ab98f67a741779527a76316f090db512639a33db2",
+          "original_sha256": "bd811737c57d13d52c41303ab98f67a741779527a76316f090db512639a33db2",
+          "changes": []
+        },
+        "source/host-observer/startup_watch.h": {
+          "sha256": "c6f56fdd38dfa84d5e4140ad89d40b35f1872983828862c534a8bc19ebf39766",
+          "original_sha256": "c6f56fdd38dfa84d5e4140ad89d40b35f1872983828862c534a8bc19ebf39766",
+          "changes": []
+        },
+        "steam_cache_guard.py": {
+          "sha256": "635a3239733e4bb8eaf94ab2c7b2807f08554b717a69b92d51a0e206286ba230",
+          "original_sha256": "635a3239733e4bb8eaf94ab2c7b2807f08554b717a69b92d51a0e206286ba230",
+          "changes": []
+        },
+        "targeted_startup.py": {
+          "sha256": "8a9cb7c91f79577cae34dd153483b314a5e7eaf6c7564078f7093053e2265ee7",
+          "original_sha256": "8a9cb7c91f79577cae34dd153483b314a5e7eaf6c7564078f7093053e2265ee7",
+          "changes": []
+        },
+        "teardown_score.py": {
+          "sha256": "d5703225cfc6e4759ef46caa61e3a58f50b290278c262953b8d2360468e92b13",
+          "original_sha256": "d5703225cfc6e4759ef46caa61e3a58f50b290278c262953b8d2360468e92b13",
+          "changes": []
+        },
+        "test_phase_capture.py": {
+          "sha256": "2c8bbefcff39c6e40d5acb9ab0433852e2cd5e472ea342f31ee4c0cc682f0c04",
+          "original_sha256": "2c8bbefcff39c6e40d5acb9ab0433852e2cd5e472ea342f31ee4c0cc682f0c04",
+          "changes": []
+        },
+        "tests/test_guard_snapshot.py": {
+          "sha256": "b2f483187f2d5a9750d32ed24c395efb2b1c3359f12926965253b35167e178d4",
+          "original_sha256": "b2f483187f2d5a9750d32ed24c395efb2b1c3359f12926965253b35167e178d4",
+          "changes": []
+        },
+        "tests/test_session_budget.py": {
+          "sha256": "0ac6fb7b640c3d47e90c45c19213a82a62410f87b2191a2e40af6013270305e7",
+          "original_sha256": "0ac6fb7b640c3d47e90c45c19213a82a62410f87b2191a2e40af6013270305e7",
+          "changes": []
+        },
+        "tests/test_steam_cache_guard.py": {
+          "sha256": "00127735884ce5aeb1144c6bc1a2d9f23e2826af5a67bef7b8a7b7171d1f359b",
+          "original_sha256": "00127735884ce5aeb1144c6bc1a2d9f23e2826af5a67bef7b8a7b7171d1f359b",
+          "changes": []
+        },
+        "tests/test_supervision.py": {
+          "sha256": "e6c308092a30dd1383ac3fd4a84e59610a9e4afd1cb48d1512d988cb560d1cea",
+          "original_sha256": "e6c308092a30dd1383ac3fd4a84e59610a9e4afd1cb48d1512d988cb560d1cea",
+          "changes": []
+        },
+        "uninstall.ps1": {
+          "sha256": "90a8a3357ce60de38d28b59ce145c4aaff6020afec46fa04287e3cbde0229de1",
+          "original_sha256": "90a8a3357ce60de38d28b59ce145c4aaff6020afec46fa04287e3cbde0229de1",
+          "changes": []
+        },
+        "vendor/gameslot.py": {
+          "sha256": "7a939829c6a782c774226a5c72f4137c1b94af60730d02c75b6251bfd2ceaf3d",
+          "original_sha256": "7a939829c6a782c774226a5c72f4137c1b94af60730d02c75b6251bfd2ceaf3d",
+          "changes": []
+        },
+        "vendor/host_gate.py": {
+          "sha256": "b1029fa7dd4cabba3678538584e0abe5b311e1b00f5aa00819fd98db2cae4e59",
+          "original_sha256": "b1029fa7dd4cabba3678538584e0abe5b311e1b00f5aa00819fd98db2cae4e59",
+          "changes": []
+        },
+        "verify.ps1": {
+          "sha256": "11830c0d8aefcb8ce6efba7b3e34dc9a393f1d5d097249d565dd7cfed06f4bb2",
+          "original_sha256": "11830c0d8aefcb8ce6efba7b3e34dc9a393f1d5d097249d565dd7cfed06f4bb2",
+          "changes": []
+        }
+      },
+      "excluded": [
+        "CREDITS.md",
+        "LICENSE",
+        "manifest.json",
+        "payload/JoinStoryClient/result-observer.dll",
+        "payload/M2bNativeBridge/bridge.dll",
+        "payload/M2bNativeBridge/result-observer.dll",
+        "preserved-source-pins.json",
+        "README.md"
+      ]
+    }
+  },
+  "notice": "Source snapshots only; no installable manifest or binaries."
+}

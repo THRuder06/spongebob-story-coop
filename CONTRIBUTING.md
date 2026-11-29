@@ -1,6 +1,6 @@
 # Contributing
 
-This repository currently contains documentation only. Runtime source, supported build instructions and an open-source license have not been published. Please do not infer that an installable mod exists here or upload a private development package to fill that gap.
+This repository contains experimental source snapshots and documentation under the preserved MIT license. It does not yet provide an installable mod or a verified clean-clone native build. Read [source boundaries and offline tests](docs/SOURCE.md). Do not upload a private development package to fill the missing binary/dependency gap.
 
 ## Useful contributions
 
@@ -22,8 +22,8 @@ A crash, a supervisor refusal, a timeout and a normal cancellation are different
 
 - Keep changes small and show what was actually tested.
 - Label offline simulations separately from native and two-PC tests.
-- Do not claim source tests or CI are available when they are not published.
+- Use the published offline test command and state its limited scope. There is no automated native or multiplayer CI here.
 - Do not silently rewrite old acceptance results; original strict M2b remains 24/25.
 - Keep heavy diagnostics out of eventual ordinary gameplay.
 
-See [SECURITY.md](SECURITY.md) before sharing security-sensitive details. Future source contributions require an explicit project license and dependency review.
+See [SECURITY.md](SECURITY.md) before sharing security-sensitive details. Preserve the existing license/attribution and review dependencies for any contributed source.
