@@ -218,3 +218,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Story Co-op: private development state and proprietary artifacts
+/local/
+/runs/
+/incoming/
+/backups/
+/test-install/
+*.private.*
+*.sav
+remotecache.vdf
+steam_appid.txt
+*.dmp
+*.mdmp
+*.etl
+*.evtx
+CrashContext.runtime-xml
+/Saved/
+*.pak
+*.uasset
+*.umap
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+
+# Ignore rules are not a privacy audit. Review every staged file before publishing.
