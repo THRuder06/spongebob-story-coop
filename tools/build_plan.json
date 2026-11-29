@@ -1,0 +1,143 @@
+{
+  "schema": "storycoop-build-plan-v1",
+  "game_build": "5916469",
+  "profiles": {
+    "host-context-error-cleanup-v1": {
+      "targets": [
+        {
+          "source": "source/host-metadata/bridge.cpp",
+          "destination": "payload/M2bNativeBridge/bridge.dll",
+          "exports": [
+            "bridge_cancel",
+            "bridge_live_host",
+            "bridge_tick"
+          ],
+          "reference_text_sha256": "771510c69327b52fbb8428464cd0a87e0fac263295da8dc85990903ac779957b"
+        },
+        {
+          "source": "source/host-observer/result_observer.cpp",
+          "destination": "payload/M2bNativeBridge/result-observer.dll",
+          "exports": [
+            "observer_bootstrap",
+            "observer_cancel",
+            "observer_client_pulse",
+            "observer_start_client",
+            "observer_tick",
+            "observer_watch_startup"
+          ],
+          "reference_text_sha256": "7ddc2c1ed3355ceaf218763acf0b2fd1acc75f8138341ef2d4135ba9a1cae3c7"
+        },
+        {
+          "source": "source/camera/camera.cpp",
+          "destination": "payload/M2bNativeBridge/camera.dll",
+          "exports": [
+            "camera_tick",
+            "observer_ui_gate",
+            "observer_ui_input"
+          ],
+          "reference_text_sha256": "fad03e7b0294af96c4783db1bad45a74c613b690da2ee6513a5d0a5a99cb19a0"
+        },
+        {
+          "source": "source/camera/perf_spans.cpp",
+          "destination": "payload/M2bNativeBridge/perf.dll",
+          "exports": [
+            "begin_camera_state",
+            "begin_endpoint",
+            "begin_enumeration",
+            "begin_live_host",
+            "begin_serial",
+            "begin_state_probe",
+            "begin_static_lookup",
+            "begin_ui",
+            "begin_writer_flush",
+            "end_camera_state",
+            "end_endpoint",
+            "end_enumeration",
+            "end_live_host",
+            "end_serial",
+            "end_state_probe",
+            "end_static_lookup",
+            "end_ui",
+            "end_writer_flush",
+            "perf_finish",
+            "perf_stop_if_requested"
+          ],
+          "reference_text_sha256": "5a5055be672706faa56051595d0ff68ab8581b2d4308a762448f424f8bf64291"
+        },
+        {
+          "source": "native/result_observer.cpp",
+          "destination": "payload/JoinStoryClient/result-observer.dll",
+          "exports": [
+            "observer_bootstrap",
+            "observer_cancel",
+            "observer_client_pulse",
+            "observer_identity",
+            "observer_start_client",
+            "observer_tick",
+            "observer_watch_startup",
+            "observer_world"
+          ],
+          "reference_text_sha256": "0e43aaf902c5f457d0ca6dcb28d4568f014aa0d0bb26ddfcee5ac8687b9ac4a4"
+        }
+      ],
+      "native_policy_tests": [
+        "native/admission_tests.cpp",
+        "source/host-observer/admission_tests.cpp",
+        "source/camera/policy_tests.cpp"
+      ]
+    },
+    "minimal-v9-client": {
+      "targets": [
+        {
+          "source": "native/result_observer.cpp",
+          "destination": "payload/JoinStoryClient/result-observer.dll",
+          "exports": [
+            "observer_bootstrap",
+            "observer_cancel",
+            "observer_client_pulse",
+            "observer_dispatch_gate",
+            "observer_identity",
+            "observer_menu_pop",
+            "observer_menu_push",
+            "observer_menu_selftest",
+            "observer_start_client",
+            "observer_tick",
+            "observer_ui_gate",
+            "observer_ui_input",
+            "observer_watch_startup",
+            "observer_world"
+          ],
+          "reference_text_sha256": "36600560915468d2af079f52d946492102d6a6f51d134d6c95c9317560485904"
+        },
+        {
+          "source": "source/host-metadata/bridge.cpp",
+          "destination": "payload/M2bNativeBridge/bridge.dll",
+          "exports": [
+            "bridge_cancel",
+            "bridge_tick"
+          ],
+          "reference_text_sha256": "37965e670aa6d507b50ba2b6c0bf743328feeb358274079d0d457276fffa3aa1"
+        },
+        {
+          "source": "source/host-observer/result_observer.cpp",
+          "destination": "payload/M2bNativeBridge/result-observer.dll",
+          "exports": [
+            "observer_bootstrap",
+            "observer_cancel",
+            "observer_client_pulse",
+            "observer_start_client",
+            "observer_tick",
+            "observer_watch_startup"
+          ],
+          "reference_text_sha256": "7ddc2c1ed3355ceaf218763acf0b2fd1acc75f8138341ef2d4135ba9a1cae3c7"
+        }
+      ],
+      "native_policy_tests": [
+        "native/admission_tests.cpp",
+        "source/host-observer/admission_tests.cpp",
+        "native/dispatch_tests.cpp",
+        "native/teardown_policy_tests.cpp"
+      ]
+    }
+  }
+}

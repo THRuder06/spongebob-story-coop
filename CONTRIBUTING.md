@@ -1,6 +1,6 @@
 # Contributing
 
-This repository contains experimental source snapshots and documentation under the preserved MIT license. It does not yet provide an installable mod or a verified clean-clone native build. Read [source boundaries and offline tests](docs/SOURCE.md). Do not upload a private development package to fill the missing binary/dependency gap.
+This repository contains experimental source snapshots and documentation under the preserved MIT license. A developer build procedure now produces complete local test packages, but those builds are not a validated playable release. Read [source boundaries and offline tests](docs/SOURCE.md). Do not upload a private development package to fill the missing binary/dependency gap.
 
 ## Useful contributions
 
@@ -22,7 +22,7 @@ A crash, a supervisor refusal, a timeout and a normal cancellation are different
 
 - Keep changes small and show what was actually tested.
 - Label offline simulations separately from native and two-PC tests.
-- Use the published offline test command and state its limited scope. There is no automated native or multiplayer CI here.
+- Use the published offline test command and state its limited scope. The build tool also runs pure native policy tests; there is no multiplayer CI here.
 - Do not silently rewrite old acceptance results; original strict M2b remains 24/25.
 - Keep heavy diagnostics out of eventual ordinary gameplay.
 

@@ -12,6 +12,7 @@ Review: 2026-11-29. Historical runtime conclusions below are based on preserved 
 | Minimal-v9 / host-core | Preserved functional baselines with known discovery/performance costs | Equivalent performance between the client and host paths |
 | HostContext-v1 | Local functional/smoothness observations; separate two-PC attempts preserved | Successful new remote admission or strict matched A/B performance improvement |
 | HostContextErrorCleanup-v1 | Offline Lua error-path and negative checks, restoration-event gate checks, inherited supervision/budget checks | Actual camera-hook restoration in a run of this candidate; a fix for the remote-controller rejection |
+| Developer source build | All 8 native artifact instances compiled; reference exports and code sections matched with the available compiler; 7 native policy programs, 61 Python fixtures and 9 build/installer-fixture tests passed | A new real-game installation, successful new remote admission, other-toolchain equivalence or release readiness |
 
 Detailed development evidence includes private identities and system data and is not published. Historical runtime results are maintainer summaries, not independently reproducible public test artifacts. The exported offline tests are available separately and do not reproduce those runtime results. Missing or failed results remain missing or failed.
 

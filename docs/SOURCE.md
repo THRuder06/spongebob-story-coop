@@ -1,6 +1,6 @@
 # Source snapshots and development boundary
 
-This repository now includes **experimental source snapshots**, not an installable release. The code is incomplete and exact-build-specific. Publishing it does not certify remote admission, resolve performance issues or start Developer Alpha.
+This repository includes **experimental source snapshots and a developer package builder**, not a validated playable release. The code is incomplete and exact-build-specific. Publishing it does not certify remote admission, resolve performance issues or start Developer Alpha. See [build/install instructions](BUILDING.md) or [Russian instructions](BUILDING.ru.md).
 
 For step-by-step PowerShell instructions in Russian, see [RUNNING.ru.md](RUNNING.ru.md). It includes offline tests, CLI help, limitations of native build recipes and conditional supervised launch/cancel instructions for approved complete packages.
 
@@ -40,9 +40,9 @@ Export validation on Windows completed with **61 Python fixture tests passing**:
 
 The existing native build scripts are retained as development recipes. Their machine-specific SDK root has been replaced by a mandatory `-SdkRoot` parameter. The expected layout is explicitly visible in those scripts (`VC/bin`, `VC/include`, `SDK/include`, library directories). This is not a recommendation to use an arbitrary installed toolchain: ABI/toolchain equivalence and output reproducibility must be established separately.
 
-No native compilation was performed for this export. The recipes do not cover a verified end-to-end build of every deployment artifact. In particular, do not assume that rebuilding one observer reproduces all preserved bridge DLLs, or that the source under `source/host-observer/` is interchangeable with `native/`.
+The subsequent developer builder maps every deployment artifact explicitly in `tools/build_plan.json`. It compiled all eight DLL instances using the existing MSVC19.12.25835.0 toolchain, with matching reference exports and `.text` hashes, and ran seven pure native policy programs. This is not full-file DLL identity or native runtime validation. Do not assume that `source/host-observer/` is interchangeable with `native/`.
 
-There is currently **no verified clean-clone build-and-install procedure**. Missing steps are toolchain/dependency verification, exact artifact-to-source reconciliation, complete native build recipes, a fresh reviewed package manifest and guarded runtime validation. Do not create a manifest that omits missing binaries merely to satisfy package verification.
+`tools/build.py` supplies the complete compile/test/package procedure, including fresh runtime manifests and the shared restoration auditor. The installer was exercised on synthetic files only; a new real-game installation/launch was not performed. Guarded runtime validation remains necessary, especially with another compiler/SDK. Do not create a manifest that omits missing binaries merely to satisfy package verification.
 
 ## Pinned development target
 
@@ -58,7 +58,7 @@ These values identify the development target, not a compatibility promise for ot
 - Private tickets, account/lobby IDs, machine configuration and installation receipts.
 - Runtime `manifest.json`, historical package manifests and private investigation notes.
 
-`SOURCE_EXPORT.json` describes source provenance; it is **not** a deployable runtime manifest. The preserved launcher/package scripts therefore refuse to operate as a complete installation from this checkout. Their safeguards are not removed. Offline tests remain available without a deployment.
+`SOURCE_EXPORT.json` describes source provenance; it is **not** a deployable runtime manifest. The preserved launcher/package scripts refuse to operate as a complete installation directly from `runtimes/`. The builder produces separate complete `artifacts/<name>/<profile>/package/` directories with newly verified manifests. Their safeguards are not removed. Offline tests remain available without a deployment.
 
 ## Licensing
 
